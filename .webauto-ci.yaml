@@ -75,8 +75,8 @@ artifacts:
           user: autoware
           exec: ./.webauto-ci/main/asset-deploy/run.sh
           ml_packages:
-            -name: centerpoint_tiny2_Yuan
-             release: demo/mlmodel/v0.0.2
+            - name: centerpoint_tiny2_Yuan
+              release: demo/mlmodel/v0.0.2
       base_container_image:
         from: ubuntu:22.04
       output_container_image:
